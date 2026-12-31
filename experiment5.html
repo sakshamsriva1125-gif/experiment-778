@@ -6,70 +6,61 @@
 </head>
 <body>
 
-<h2 align="center">Student Registration Form</h2>
-<hr>
+    <h1 align="center">Student Registration Form</h1>
 
-<form method="post" action="submit.html">
+    <hr>
 
-    <p>
+    <form>
+
         <label>Full Name:</label>
-        <input type="text" name="fullname"
-        placeholder="Enter your full name" required>
-    </p>
+        <input type="text" placeholder="Enter your full name">
+        <br><br>
 
-    <p>
         <label>Email:</label>
-        <input type="email" name="email"
-        placeholder="Enter valid email address" required>
-    </p>
+        <input type="email" placeholder="Enter valid email address">
+        <br><br>
 
-    <p>
         <label>Password:</label>
-        <input type="password" name="password"
-        placeholder="Enter password" required>
-    </p>
+        <input type="password" placeholder="Enter password">
+        <br><br>
 
-    <p>
         <label>Gender:</label>
-        <input type="radio" name="gender" value="Male" required> Male
-        <input type="radio" name="gender" value="Female"> Female
-        <input type="radio" name="gender" value="Other"> Other
-    </p>
+        <input type="radio" name="gender"> Male
+        <input type="radio" name="gender"> Female
+        <input type="radio" name="gender"> Other
+        <br><br>
 
-    <p>
         <label>Course:</label>
-        <select name="course" required>
-            <option value="">-- Select Course --</option>
-            <option value="CSE">CSE</option>
-            <option value="IT">IT</option>
-            <option value="ECE">ECE</option>
+        <select>
+            <option>-- Select Course --</option>
+            <option>B.Tech</option>
+            <option>BCA</option>
+            <option>MCA</option>
+            <option>BBA</option>
+            <option>MBA</option>
         </select>
-    </p>
+        <br><br>
 
-    <p>
         <label>Contact No:</label>
-        <input type="tel" name="contact"
-        placeholder="Enter phone number" required>
-    </p>
+        <input type="tel" placeholder="Enter phone number">
+        <br><br>
 
-    <p>
-        <label>Address:</label><br>
-        <textarea name="address" rows="4" cols="40"
-        placeholder="Enter your address" required></textarea>
-    </p>
+        <label>Address:</label>
+        <br>
+        <textarea rows="4" cols="34" placeholder="Enter your address"></textarea>
+        <br><br>
 
-    <p>
         <input type="submit" value="Register">
         <input type="reset" value="Clear">
+
+    </form>
+
+    <br>
+    <hr>
+
+    <p align="center">
+        &copy; 2025 Student Registration Portal
     </p>
-
-</form>
-
-<hr>
-
-<p align="center">
-    &copy; 2025 Student Registration Portal
-</p>
 
 </body>
 </html>
